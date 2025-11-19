@@ -1,0 +1,368 @@
+/* style.css */
+
+/* ======================== */
+/* 0. Змінні та Основа */
+/* ======================== */
+:root {
+    --color-gold: #A0835B; /* Основний колір дизайну (золотисто-коричневий) */
+    --color-brown: #8B4513; /* Темний коричневий */
+    --color-light: #F8F8F8; /* Світлий фон */
+    --color-text: #333333;
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Roboto', sans-serif;
+    --padding-section: 80px 0;
+    --color-dark-bg: #EAE3D4; /* Пісочний фон для світлих секцій */
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--color-text);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Заголовки */
+h1, h2, h3, .stat-number {
+    font-family: var(--font-heading);
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5em;
+    margin-bottom: 60px;
+    font-weight: 900;
+}
+
+.subtitle {
+    font-size: 2em;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+strong {
+    font-weight: 900;
+}
+
+/* ======================== */
+/* 1. Hero Секція */
+/* ======================== */
+
+.hero {
+    position: relative;
+    height: 90vh;
+    /* 🖼️ ФОН: Кава в зернах, чашка на передньому плані */
+    background: url('images/hero-bg.jpg') no-repeat center center/cover;
+    color: white;
+    display: flex;
+    align-items: center;
+    text-align: left;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.4); 
+}
+
+.hero .container {
+    position: relative;
+    z-index: 10;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 0;
+    position: absolute;
+    top: 0;
+    left: 20px;
+    right: 20px;
+    max-width: 1160px;
+}
+
+.logo {
+    font-size: 1.8em;
+    font-weight: 900;
+}
+
+.hero-content {
+    max-width: 600px;
+    padding-top: 150px; 
+}
+
+.hero-content h1 {
+    font-size: 4em;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: var(--color-gold);
+    color: var(--color-text);
+    font-weight: 700;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn:hover {
+    background-color: #CDBA96;
+}
+
+/* ======================== */
+/* 2. About Us Секція */
+/* ======================== */
+
+.about-us {
+    padding: var(--padding-section);
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.placeholder {
+    height: 350px;
+    /* 🖼️ ЗОБРАЖЕННЯ: Бариста або процес обсмажування/готування кави */
+    background: url('images/roast-live.jpg') no-repeat center center/cover;
+    border-radius: 5px;
+}
+
+.about-text {
+    padding: 20px 0;
+}
+
+.link {
+    color: var(--color-brown);
+    font-weight: 700;
+    transition: color 0.3s;
+}
+
+/* ======================== */
+/* 3. Menu Секція */
+/* ======================== */
+
+.menu-section {
+    padding: var(--padding-section);
+    background-color: var(--color-dark-bg); /* Світлий фон */
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+}
+
+.menu-item {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #E0E0E0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 150px;
+    transition: box-shadow 0.3s;
+}
+
+.menu-item h3 {
+    font-size: 1.5em;
+    margin-bottom: 5px;
+    color: var(--color-brown);
+}
+
+.price {
+    font-size: 1.8em;
+    font-weight: 900;
+    color: var(--color-gold);
+    align-self: flex-end;
+}
+
+/* ======================== */
+/* 4. Visual Gallery Секція (Зображення) */
+/* ======================== */
+
+.visual-gallery {
+    padding: var(--padding-section);
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 250px);
+    gap: 15px;
+}
+
+.item-1 { grid-row: span 2; }
+.item-5 { grid-column: span 2; }
+
+.gallery-item {
+    background-color: #EAEAEA;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 3px;
+    transition: opacity 0.3s;
+}
+
+/* 🖼️ ФОН: Призначення для зображень галереї */
+.item-1 { background-image: url('images/gallery-1-tall.jpg'); } /* Людина з чашкою */
+.item-2 { background-image: url('images/gallery-2.jpg'); } /* Процес приготування */
+.item-3 { background-image: url('images/gallery-3.jpg'); } /* Зерна і холдер */
+.item-4 { background-image: url('images/gallery-4.jpg'); } /* Лате арт */
+.item-5 { background-image: url('images/gallery-5-wide.jpg'); } /* Столики в кав'ярні */
+
+
+/* ======================== */
+/* 5. Stats Секція (Темний фон) */
+/* ======================== */
+
+.stats-section {
+    padding: 100px 0;
+    background-color: var(--color-gold); 
+    color: white;
+    text-align: center;
+}
+
+.stats-section .section-title {
+    color: white;
+}
+
+.stats-grid {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.stat-item {
+    flex-basis: 200px; 
+}
+
+.stat-number {
+    font-size: 4.5em;
+    font-weight: 900;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.stat-label {
+    font-size: 1.1em;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* ======================== */
+/* 6. Blog Posts Секція */
+/* ======================== */
+
+.blog-posts {
+    padding: var(--padding-section);
+}
+
+.posts-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.post-item {
+    text-align: center;
+}
+
+.post-image {
+    height: 300px;
+    background-color: #EAEAEA;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 20px;
+    transition: transform 0.3s;
+}
+
+.post-image:hover {
+    transform: translateY(-5px); 
+}
+
+/* 🖼️ ФОН: Зображення для постів */
+.post-1 { background-image: url('images/post-latte.jpg'); } /* Рука з лате арт */
+.post-2 { background-image: url('images/post-cheers.jpg'); } /* Кухоль з написом */
+
+.post-title {
+    font-size: 1.3em;
+    color: var(--color-text);
+    margin-bottom: 5px;
+}
+
+.post-date {
+    color: #999;
+    font-size: 0.9em;
+}
+
+/* ======================== */
+/* 7. Footer */
+/* ======================== */
+
+.footer {
+    background-color: var(--color-brown);
+    color: #B0B0B0;
+    text-align: center;
+    padding: 25px 0;
+    font-size: 0.9em;
+}
+
+
+/* ======================== */
+/* 8. Адаптивність (Media Queries) */
+/* ======================== */
+
+/* Планшети (до 992px) */
+@media (max-width: 992px) {
+    .about-grid {
+        grid-template-columns: 1fr; 
+    }
+    .about-visual {
+        order: -1; 
+    }
+}
+
+/* Мобільні телефони (до 600px) */
+@media (max-width: 600px) {
+    .hero-content h1 {
+        font-size: 2.2em;
+    }
+    
+    .menu-grid {
+        grid-template-columns: 1fr; 
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr; 
+        grid-template-rows: repeat(5, 200px);
+    }
+    .item-1, .item-5 {
+        grid-row: auto;
+        grid-column: auto;
+    }
+
+    .posts-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .stat-item {
+        flex-basis: 45%; 
+    }
+}

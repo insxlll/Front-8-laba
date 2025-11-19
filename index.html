@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee House - Ваш ідеальний ранок</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        /* Фонове зображення для Hero-секції (використовуємо плейсхолдер 1000x800) */
+        .hero {
+            background: url('https://picsum.photos/1000/800?grayscale&random=1') no-repeat center center/cover;
+        }
+        /* Візуальний елемент для секції "Про нас" (використовуємо плейсхолдер 600x400) */
+        .placeholder {
+            background: url('https://picsum.photos/600/400?random=2') no-repeat center center/cover;
+        }
+        /* Зображення галереї */
+        .item-1 { background-image: url('https://picsum.photos/400/500?random=3'); } /* Великий елемент */
+        .item-2 { background-image: url('https://picsum.photos/300/250?random=4'); }
+        .item-3 { background-image: url('https://picsum.photos/300/250?random=5'); }
+        .item-4 { background-image: url('https://picsum.photos/300/250?random=6'); }
+        .item-5 { background-image: url('https://picsum.photos/600/250?random=7'); } /* Широкий елемент */
+        /* Зображення постів */
+        .post-1 { background-image: url('https://picsum.photos/400/300?random=8'); }
+        .post-2 { background-image: url('https://picsum.photos/400/300?random=9'); }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">Coffee House</a>
+            </nav>
+            <div class="hero-content">
+                <h1>Start your day with a **black Coffee**</h1>
+                <p>Ексклюзивна кава, обсмажена до досконалості.</p>
+                <a href="#menu" class="btn">Замовити зараз</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="about-us">
+        <div class="container about-grid">
+            <div class="about-visual">
+                <div class="placeholder"></div> 
+            </div>
+            <div class="about-text">
+                <h2 class="subtitle">We Roast our Coffee Making live</h2>
+                <p>Дізнайтеся про наш ретельний процес обсмажування зерен. Відбір найкращої арабіки, ручна робота та відданість якості — ось що робить наш напій особливим. Кожна чашка — це історія.</p>
+                <a href="#" class="link">Читати більше...</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <h2 class="section-title">What kind of Coffee we serve for you</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <h3>Espresso</h3>
+                    <p>Міцний концентрат, основа всіх напоїв.</p>
+                    <span class="price">3$</span>
+                </div>
+                <div class="menu-item">
+                    <h3>Americano</h3>
+                    <p>Класичний еспресо, розбавлений водою.</p>
+                    <span class="price">3.5$</span>
+                </div>
+                <div class="menu-item">
+                    <h3>Latte</h3>
+                    <p>Еспресо, багато спіненого молока.</p>
+                    <span class="price">4.5$</span>
+                </div>
+                <div class="menu-item">
+                    <h3>Cappuccino</h3>
+                    <p>Еспресо, гаряче молоко та густа піна.</p>
+                    <span class="price">4$</span>
+                </div>
+                <div class="menu-item">
+                    <h3>Mocha</h3>
+                    <p>Латте з додаванням шоколаду.</p>
+                    <span class="price">5$</span>
+                </div>
+                <div class="menu-item">
+                    <h3>Frappe</h3>
+                    <p>Освіжаючий холодний кавовий напій.</p>
+                    <span class="price">5.5$</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="visual-gallery">
+        <div class="container">
+            <h2 class="section-title">What kind of Coffee we serve for you</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item item-1"></div>
+                <div class="gallery-item item-2"></div>
+                <div class="gallery-item item-3"></div>
+                <div class="gallery-item item-4"></div>
+                <div class="gallery-item item-5"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats-section">
+        <div class="container">
+            <h2 class="section-title">What kind of Coffee we serve for you</h2>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <span class="stat-number">2538</span>
+                    <p class="stat-label">Проданих чашок</p>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">7562</span>
+                    <p class="stat-label">Обсмажених зерен (кг)</p>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">2013</span>
+                    <p class="stat-label">Рік заснування</p>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">10538</span>
+                    <p class="stat-label">Щасливих клієнтів</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="blog-posts">
+        <div class="container">
+            <h2 class="section-title">What kind of Coffee we serve for you</h2>
+            <div class="posts-grid">
+                <div class="post-item">
+                    <div class="post-image post-1"></div>
+                    <h3 class="post-title">Секрет ідеальної пінки для лате</h3>
+                    <p class="post-date">10 Вересень 2025</p>
+                </div>
+                <div class="post-item">
+                     <div class="post-image post-2"></div>
+                    <h3 class="post-title">Як вибрати ідеальний сорт зерен</h3>
+                    <p class="post-date">05 Вересень 2025</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Coffee House. Усі права захищені.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
